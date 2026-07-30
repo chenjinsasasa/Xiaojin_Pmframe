@@ -118,6 +118,10 @@ git -C "$HOME/.agents/skills/pmframe-xiaojin" pull --ff-only
 
 更新后如未生效，请重启 Codex。
 
+## License
+
+本项目采用 [MIT License](LICENSE)。
+
 ## 反馈
 
 遇到问题或希望补充新的产品工作流，请在仓库中提交 Issue。
