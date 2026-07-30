@@ -1,8 +1,4 @@
 interface:
-  display_name: "Xiaojin Skill"
-  short_description: "小锦个人 Codex 工作流编排入口"
-  brand_color: "#2563EB"
-  default_prompt: "Use $xiaojinskill to classify my task, choose the right workflow, and deliver a verified result."
-
-policy:
-  allow_implicit_invocation: true
+  display_name: "PMFrame 小锦"
+  short_description: "PRD orchestration for discovery, review, and planning"
+  default_prompt: "Use $pmframe-xiaojin to turn this product request into a reviewable PRD, revision plan, or incremental update."
